@@ -1,7 +1,7 @@
 # Computer-Assisted Intervention in Capsule Endoscopy: A Real-Time Edge-AI Auditing System
 <img src="figures/fig1.jpg" alt="Pipeline" width="700">
 
-Welcome to the anonymous repository for our MICCAI 2026 paper, currently under double-blind peer review. Here, you'll find scripts, datasets, and models essential and software on edge AI device for our research. 🚀
+Welcome to the official repository for our MICCAI 2026 paper. Here, you'll find scripts, datasets, and models essential and software on edge AI device for our research. 🚀
 
 
 ## Repository Structure
@@ -66,7 +66,7 @@ Models were trained/validated in 60 studies (~3.2M frames) and evaluated in 20 i
 | STL 195 | 87.4±7.2 | 89.3±7.8 | 93.3±3.7 | 96.0±3.6 | 87.3±12.0 | 90.7±4.7 | 93.2±4.2 | [model](https://drive.google.com/uc?id=1fKGyQLhtpS3K8kM8X3dYKRuGntPd8dy8) |
 | MTL 5 | 58.7±20.2 | 72.8±17.5 | 85.6±6.5 | 94.5±3.5 | 82.8±10.6 | 78.9±6.5 | 92.4±5.1 | [model](https://drive.google.com/uc?id=1Dz8BpQEvUdX6L_r6Lat3fwf9k0Le2xSN) |
 | MTL 31 | 70.0±19.1 | 89.7±7.7 | 93.1±3.5 | 94.4±3.8 | 81.7±11.8 | 85.8±6.5 | 93.8±4.0 | [model](https://drive.google.com/uc?id=19wNcGkmCKoDSn-7FM_b2iwZOEZIXYDb_) |
-| **MTL 75\*** | 87.0±7.6\* | 89.5±7.7\* | 93.0±4.2\* | 95.9±3.5\* | 86.9±11.2\* | 90.3±5.3\* | 93.0±4.2 | [model](https://drive.google.com/uc?id=1QWMubXW5piZiEeJQ46uxx-Vj3XkakTxC) |
+| **MTL 75\*** | 87.0±7.6\* | 89.5±7.7\* | 92.1±4.7\* | 95.9±3.5\* | 86.9±11.2\* | 90.3±5.3\* | 93.0±4.2 | [model](https://drive.google.com/uc?id=1QWMubXW5piZiEeJQ46uxx-Vj3XkakTxC) |
 | MTL 195 | 22.9±12.1 | 67.4±18.2 | 92.5±4.4 | 95.4±3.5 | 85.5±11.2 | 72.8±6.4 | 92.4±4.1 | [model](https://drive.google.com/uc?id=1u0LPRD4-i8PnSmhPY-Y6Qg1Vf9HsDM3V) |
 
 ---
@@ -81,7 +81,7 @@ Models were trained/validated in 60 studies (~3.2M frames) and evaluated in 20 i
 <!--
 📂 For a detailed breakdown, refer to the [image_classification.md](image_classification/image_classification.md), [sequence_model.md](sequence_model/image_classification.md)  file.
 -->
-📂 The trained models are available. However, the training scripts for anatomical classification will be available after the peer-review process is completed.
+📂 The trained models are available. However, the training scripts for anatomical classification will be available in September 2026, upon official publication of the paper.
 
 
 ## 🏥 Task 2/2 Anomaly Classification: Single-frame and Multi-frame
@@ -89,7 +89,7 @@ Models were trained/validated in 60 studies (~3.2M frames) and evaluated in 20 i
 <!--
 📂 For a detailed breakdown, refer to the [image_classification.md](image_classification/image_classification.md), [sequence_model.md](sequence_model/image_classification.md)  file.
 -->
-📂 The trained models are available. However, the training scripts will be available after the peer-review process is completed.
+📂 The trained models are available. However, the training scripts will be available in September 2026, upon official publication of the paper.
 
 ### Performance comparison of single-frame and multi-frame approaches for binary anomaly detection
 
@@ -124,7 +124,7 @@ Same data split and 95% CI estimation as in Table 1. **\*** Deployment on the ed
 | ResNet50 | [log_resnet_jetson](https://drive.google.com/uc?id=1Oxt5JEqe19BhCb5IEg3sdqMUPX3LU0gV) |
 | MTL-75 | [log_mtl_jetson](https://drive.google.com/uc?id=1n6i5EZeqUd4_hSYbEsLOKgKmjuANZSsa) |
 
-📂 The trained models are available. However, the training and other scripts will be available after the peer-review process is completed.
+📂 The trained models are available. However, the training and other scripts will be available in September 2026, upon official publication of the paper.
 
 
 ## 🔨 Installation
@@ -135,7 +135,7 @@ Please refer to the [libraries.md](docs/libraries.md) file for detailed installa
 ## 📓 Notebooks
 `predict_colab.ipynb`:  Use this notebook to run sequence classification tasks for inference.
 
-> **Note 🗈:** To preserve anonymity, the notebook is hosted externally.  
+> **Note 🗈:** The notebook is hosted externally.  
 > Please download the file and run it in Google Colab or on your local machine.
 
 [![Download (Proton Drive)](https://img.shields.io/badge/Proton%20Drive-Download-6D4AFF?logo=protondrive&logoColor=white)](https://drive.proton.me/urls/TAPX11K7BW#GOFkE8oIyii6)

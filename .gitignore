@@ -1,3 +1,5 @@
+.*
+*.pdf
 data/*
 !data/data.md
 docs/*
